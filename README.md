@@ -844,3 +844,4 @@ Returns a response containing the specific album details
 # spotify-clone-remix
 # spotify-remix-clone
 # spotify-clone-app
+# spotify-clone-app
