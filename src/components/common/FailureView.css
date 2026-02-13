@@ -1,0 +1,64 @@
+.failure-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  min-height: 400px;
+  width: 100%;
+}
+
+.failure-img {
+  width: 300px; /* Standard size for CCBP failure images */
+  max-width: 80%;
+  margin-bottom: 24px;
+}
+
+.failure-heading {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 12px;
+  font-family: 'Roboto';
+}
+
+.failure-description {
+  color: #94a3b8; /* Muted grey/blue color */
+  font-size: 16px;
+  margin-bottom: 24px;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.retry-button {
+  background-color: #4f46e5; /* Professional blue or use #1db954 for Spotify Green */
+  color: #ffffff;
+  border: none;
+  padding: 12px 32px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  outline: none;
+}
+
+.retry-button:hover {
+  background-color: #3730a3;
+  transform: translateY(-2px); /* Slight lift effect */
+}
+
+.retry-button:active {
+  transform: translateY(0);
+}
+
+/* For mobile responsiveness */
+@media screen and (max-width: 576px) {
+  .failure-img {
+    width: 200px;
+  }
+
+  .failure-heading {
+    font-size: 20px;
+  }
+}

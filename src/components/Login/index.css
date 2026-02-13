@@ -1,0 +1,72 @@
+/* THIS FIXES THE BACKGROUND IMAGE ISSUE */
+.login-form-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  /* ADD THESE FOUR LINES */
+  min-height: 100vh;
+  width: 100%;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/spotify-clone-login-bg.png');
+  background-size: cover;
+  background-position: center;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000; /* Spotify black */
+  padding: 40px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+}
+
+.login-website-logo {
+  width: 150px;
+  align-self: center;
+  margin-bottom: 30px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.input-label {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.username-input-field,
+.password-input-field {
+  background-color: #2e2e2e;
+  border: 1px solid #414141;
+  border-radius: 4px;
+  height: 40px;
+  padding-left: 15px;
+  color: #ffffff;
+  outline: none;
+}
+
+.login-button {
+  background-color: #1db954; /* Spotify Green */
+  color: #ffffff;
+  border: none;
+  height: 40px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.error-message {
+  color: #ff0b37;
+  font-size: 12px;
+  margin-top: 8px;
+}

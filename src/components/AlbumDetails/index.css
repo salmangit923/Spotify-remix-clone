@@ -1,0 +1,126 @@
+.album-details-route-container {
+  background: linear-gradient(180deg, #333333 0%, #121212 100%);
+  min-height: 100vh;
+  padding: 20px 40px;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+}
+
+.back-btn {
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+}
+
+/* Header Section */
+.album-header-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.album-main-img {
+  width: 250px;
+  height: 250px;
+  box-shadow: 0 4px 60px rgba(0, 0, 0, 0.5);
+}
+
+.album-label {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.album-title {
+  font-size: 48px;
+  margin: 0;
+}
+
+/* Tracklist Table Style */
+.tracks-table-container {
+  max-width: 1000px;
+}
+
+.table-header-row,
+.track-item {
+  display: grid;
+  /* Defining fixed widths for columns so they align */
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  align-items: center;
+  padding: 10px 16px;
+}
+
+.column-label {
+  color: #b3b3b3;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.separator {
+  border: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 10px 0;
+}
+
+.tracks-list {
+  padding: 0;
+  list-style-type: none;
+}
+
+.track-item {
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.track-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.track-name {
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.time-col,
+.artist-col {
+  color: #b3b3b3;
+  font-size: 14px;
+}
+
+/* Audio Player styling */
+.custom-audio {
+  height: 30px;
+  width: 200px;
+  filter: invert(100%) hue-rotate(180deg) brightness(1.5); /* Makes player look better on dark mode */
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+  .album-header-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .album-main-img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .table-header-row {
+    display: none; /* Hide headers on small screens */
+  }
+
+  .track-item {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+}
